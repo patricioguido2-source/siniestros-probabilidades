@@ -1,0 +1,6 @@
+id_cliente,nombre,apellido,correo,telefono,fecha_registro
+1,Carlos,Ramirez,carlos@email.com,4431001001,2026-01-10
+2,Ana,Lopez,ana@email.com,4431001002,2026-01-12
+3,Miguel,Torres,miguel@email.com,4431001003,2026-02-01
+4,Laura,Hernandez,laura@email.com,4431001004,2026-02-05
+5,Jose,Martinez,jose@email.com,4431001005,2026-02-10

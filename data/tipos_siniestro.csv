@@ -1,0 +1,5 @@
+id_tipo_siniestro,nombre,descripcion
+1,Choque,Colision entre vehiculos
+2,Robo,Robo de bienes asegurados
+3,Incendio,Danos ocasionados por fuego
+4,Inundacion,Danos por acumulacion de agua

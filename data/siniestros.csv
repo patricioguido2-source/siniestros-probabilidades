@@ -1,0 +1,11 @@
+id_siniestro,id_poliza,id_tipo_siniestro,id_ajustador,id_estado,fecha_siniestro,fecha_reporte,monto_reclamado,descripcion
+1,1,1,1,5,2026-03-01,2026-03-02,25000.00,Choque frontal
+2,2,1,2,5,2026-03-05,2026-03-06,40000.00,Colision lateral
+3,3,3,1,3,2026-03-10,2026-03-11,80000.00,Incendio en vivienda
+4,4,2,2,5,2026-03-15,2026-03-16,50000.00,Robo de pertenencias
+5,5,1,1,2,2026-04-01,2026-04-02,30000.00,Choque por alcance
+6,1,4,2,3,2026-04-05,2026-04-06,20000.00,Inundacion de cochera
+7,2,1,1,5,2026-04-10,2026-04-11,15000.00,Choque menor
+8,3,3,2,1,2026-04-15,2026-04-16,60000.00,Incendio menor
+9,4,2,1,4,2026-05-01,2026-05-02,45000.00,Robo de equipo
+10,5,1,2,5,2026-05-05,2026-05-06,35000.00,Colision trasera
